@@ -1,29 +1,3 @@
-&#x20;\<!-- Profile README: replace YOUR_USERNAME and contact placeholders -->
-
-\<!-- ANIMATED HEADER -->
-
-\<p align="center">   \<picture>     \<source media="(prefers-color-scheme: dark)" srcset="[https://capsule-render.vercel.app/api?type=waving&height=200&color=0:141E30,50:243B55,100:6C63FF&text=Hi%2C%20I](https://capsule-render.vercel.app/api?type=waving\&height=200\&color=0:141E30,50:243B55,100:6C63FF\&text=Hi%2C%20I)'m%20Aditi%20Patait&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Full%20Stack%20Developer&descAlignY=58&descSize=18"/>     \<source media="(prefers-color-scheme: light)" srcset="[https://capsule-render.vercel.app/api?type=waving&height=200&color=0\:E0EAFC,50\:CFDEF3,100\:B8C6DB&text=Hi%2C%20I](https://capsule-render.vercel.app/api?type=waving\&height=200\&color=0\:E0EAFC,50\:CFDEF3,100\:B8C6DB\&text=Hi%2C%20I)'m%20Aditi%20Patait&fontSize=38&fontColor=243B55&animation=fadeIn&fontAlignY=38&desc=Java%20Full%20Stack%20Developer&descAlignY=58&descSize=18"/>     \<img src="[https://capsule-render.vercel.app/api?type=waving&height=200&color=0:141E30,50:243B55,100:6C63FF&text=Hi%2C%20I](https://capsule-render.vercel.app/api?type=waving\&height=200\&color=0:141E30,50:243B55,100:6C63FF\&text=Hi%2C%20I)'m%20Aditi%20Patait&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Animated welcome banner"/>   \</picture> \</p>
-
-\<!-- TYPING ANIMATION -->
-
-\<p align="center">   \<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">     \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Java+Developer+%7C+Full+Stack+Developer;Building+Responsive+Web+Applications;Spring+Boot+%7C+React+%7C+MySQL;Turning+Ideas+Into+Digital+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=6C63FF\&center=true\&vCenter=true\&width=600\&lines=Java+Developer+%7C+Full+Stack+Developer;Building+Responsive+Web+Applications;Spring+Boot+%7C+React+%7C+MySQL;Turning+Ideas+Into+Digital+Solutions)" alt="Typing SVG"/>   \</a> \</p>
-
-\<!-- PROFILE LINKS -->
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="YOUR_LINKEDIN_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:YOUR_EMAIL">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
-
----
-
 ## 👩‍💻 About Me
 
 Java Developer with experience in building responsive and scalable web applications using Java, Spring Boot, MySQL, and REST APIs.
@@ -120,24 +94,6 @@ Passionate about building clean, maintainable, and scalable systems.
 
 ---
 
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github\&include_all_commits=true)"/>   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=transparent\&hide_border=true)"/> \</p>
-
-## 🔥 Contribution Streak
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=transparent\&hide_border=true)" alt="GitHub contribution streak"/> \</p>
-
-## 📈 Contribution Activity
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME\&theme=github-compact\&hide_border=true\&area=true)" width="100%" alt="Contribution activity graph"/> \</p>
-
-## 🏆 GitHub Trophies
-
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME\&theme=discord\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)" width="100%" alt="GitHub trophies"/> \</p>
-
----
-
 ## 🎓 Education & Certifications
 
 ### Education
@@ -148,21 +104,9 @@ Passionate about building clean, maintainable, and scalable systems.
 ### Certifications
 
 - Java Full Stack Development – Capgemini / Symbiosis.
-- Software Engineering – NPTEL, IIT Kharagpur.
+- Software Engineering – NPTEL.
+- Software Project Management – NPTEL.
 - AI Fundamentals – IBM SkillsBuild.
 - Oracle Java Foundations – LinkedIn Learning.
 - Python Essential Training – LinkedIn Learning.
 - HTML, CSS & SQL – CodeChef.
-
----
-
-## 🤝 Connect With Me
-
-\<p align="center">   \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
-
-\<p align="center">   💬 Feel free to connect with me for collaboration, opportunities, and discussions about technology! \</p>
-
-\<p align="center">   \<i>"Code. Learn. Build. Repeat."\</i> \</p>
-
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:243B55&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6C63FF,100:243B55\&height=100\&section=footer)" width="100%"/> \</p>
-
