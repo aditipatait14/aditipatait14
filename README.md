@@ -22,7 +22,7 @@ Passionate about building clean, maintainable, and scalable systems.
 
 ## 💼 Featured Projects
 
-### 1.  MilkBasket – Smart Dairy
+### 1. 🧺 MilkBasket – Smart Dairy
 
 **Technologies:** Java · Spring Boot · MySQL · JavaScript · Thymeleaf · HTML5 · CSS3 · Bootstrap
 
@@ -70,6 +70,31 @@ Passionate about building clean, maintainable, and scalable systems.
 
 - **Master of Computer Applications (MCA)** – Savitribai Phule Pune University (SPPU), 2024–2026.
 - **Bachelor of Science (Computer Science)** – Savitribai Phule Pune University (SPPU), 2020–2023.
+
+## 🛠️ Tech Stack & Skills
+
+### Programming Languages
+![Java](https://skillicons.dev/icons?i=java)
+![JavaScript](https://skillicons.dev/icons?i=js)
+
+### Frontend Development
+![HTML](https://skillicons.dev/icons?i=html)
+![CSS](https://skillicons.dev/icons?i=css)
+![React](https://skillicons.dev/icons?i=react)
+![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
+
+### Backend Development
+![Spring Boot](https://skillicons.dev/icons?i=spring)
+
+### Database
+![MySQL](https://skillicons.dev/icons?i=mysql)
+
+### Tools & IDEs
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![Postman](https://skillicons.dev/icons?i=postman)
+![VS Code](https://skillicons.dev/icons?i=vscode)
+![Eclipse](https://skillicons.dev/icons?i=eclipse)
 
 ### Certifications
 
