@@ -59,7 +59,7 @@ Passionate about building clean, maintainable, and scalable systems.
 
 [View Repository](https://github.com/aditipatait14/milkBasket)
 
----
+
 
 ### 2. 🛒 SnapCart – E-Commerce Application
 
@@ -73,7 +73,7 @@ Passionate about building clean, maintainable, and scalable systems.
 
 [View Repository](https://github.com/aditipatait14/SnapCart)
 
----
+
 
 ### 3. 📧 Business Automation Platform
 
@@ -88,12 +88,14 @@ Passionate about building clean, maintainable, and scalable systems.
 
 ---
 
-## 🎓 Education & Certifications
+## 🎓 Education
 
 ### Education
 
 - **Master of Computer Applications (MCA)** – Savitribai Phule Pune University (SPPU), 2024–2026.
 - **Bachelor of Science (Computer Science)** – Savitribai Phule Pune University (SPPU), 2020–2023.
+
+---
 
 ## 🛠️ Tech Stack & Skills
 
@@ -119,6 +121,8 @@ Passionate about building clean, maintainable, and scalable systems.
 ![Postman](https://skillicons.dev/icons?i=postman)
 ![VS Code](https://skillicons.dev/icons?i=vscode)
 ![Eclipse](https://skillicons.dev/icons?i=eclipse)
+
+---
 
 ### Certifications
 
