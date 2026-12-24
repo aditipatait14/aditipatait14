@@ -33,7 +33,7 @@ Passionate about building clean, maintainable, and scalable systems.
 
 **Key Features:** Role-based authentication · Product Management · Inventory Tracking · Order Management · Online Payments
 
-[View Repository](https://github.com/YOUR_USERNAME/REPOSITORY_NAME)
+[View Repository]([https://github.com/YOUR_USERNAME/REPOSITORY_NAME](https://github.com/aditipatait14/milkBasket))
 
 ---
 
@@ -47,7 +47,7 @@ Passionate about building clean, maintainable, and scalable systems.
 
 **Key Features:** User Authentication · Product Catalog · Shopping Cart · CRUD Operations · Order Management
 
-[View Repository](https://github.com/YOUR_USERNAME/REPOSITORY_NAME)
+[View Repository]([https://github.com/YOUR_USERNAME/REPOSITORY_NAME](https://github.com/aditipatait14/SnapCart))
 
 ---
 
@@ -61,8 +61,6 @@ Passionate about building clean, maintainable, and scalable systems.
 - Developed a scalable backend using Node.js and MongoDB.
 
 **Key Features:** Contact Management · Email Campaigns · Campaign Scheduling · Analytics Dashboard · Subscription Management
-
-[View Repository](https://github.com/YOUR_USERNAME/REPOSITORY_NAME)
 
 ---
 
