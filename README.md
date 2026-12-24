@@ -33,7 +33,7 @@ Passionate about building clean, maintainable, and scalable systems.
 
 **Key Features:** Role-based authentication · Product Management · Inventory Tracking · Order Management · Online Payments
 
-[View Repository]([https://github.com/aditipatait14/milkBasket])
+[View Repository](https://github.com/aditipatait14/milkBasket)
 
 ---
 
@@ -47,7 +47,7 @@ Passionate about building clean, maintainable, and scalable systems.
 
 **Key Features:** User Authentication · Product Catalog · Shopping Cart · CRUD Operations · Order Management
 
-[View Repository]([https://github.com/aditipatait14/SnapCart])
+[View Repository](https://github.com/aditipatait14/SnapCart)
 
 ---
 
