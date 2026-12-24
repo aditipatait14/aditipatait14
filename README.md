@@ -20,26 +20,30 @@ Passionate about building clean, maintainable, and scalable systems.
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+### 💻 Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,js](https://skillicons.dev/icons?i=java,js)" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,js](https://skillicons.dev/icons?i=java,js)" height="45" /> \</p>
 
-### Frontend Development
+### 🎨 Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,bootstrap)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,bootstrap](https://skillicons.dev/icons?i=html,css,react,bootstrap)" height="45" />
+\</p>
 
-### Backend Development
+### ⚙️ Backend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=spring,nodejs](https://skillicons.dev/icons?i=spring,nodejs)" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=spring,nodejs](https://skillicons.dev/icons?i=spring,nodejs)" height="45" /> \</p>
 
-### Database
+### 🗄️ Database
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" height="45" />
+\</p>
 
-### Tools & Technologies
+### 🔧 Tools & Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,eclipse](https://skillicons.dev/icons?i=git,github,postman,vscode,eclipse)" />
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,eclipse](https://skillicons.dev/icons?i=git,github,postman,vscode,eclipse)" height="45" />
 \</p>
 
 \<p align="center">
