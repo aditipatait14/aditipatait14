@@ -22,13 +22,13 @@ Passionate about building clean, maintainable, and scalable systems.
 
 ### 💻 Programming Languages
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,js](https://skillicons.dev/icons?i=java,js)" height="45" /> \</p>
+<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,js](https://skillicons.dev/icons?i=java,js)" height="45" /> </p>
 
 ### 🎨 Frontend Development
 
-\<p align="left">
+<p align="left">
 &#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,bootstrap](https://skillicons.dev/icons?i=html,css,react,bootstrap)" height="45" />
-\</p>
+</p>
 
 ### ⚙️ Backend Development
 
