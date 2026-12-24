@@ -18,43 +18,11 @@ Passionate about building clean, maintainable, and scalable systems.
 - Exploring REST API development, authentication, and database optimization.
 - Improving frontend development using React.js and JavaScript.
 
-## 🛠️ Technical Skills
-
-### 💻 Programming Languages
-
-<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,js](https://skillicons.dev/icons?i=java,js)" height="45" /> </p>
-
-### 🎨 Frontend Development
-
-<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,bootstrap](https://skillicons.dev/icons?i=html,css,react,bootstrap)" height="45" />
-</p>
-
-### ⚙️ Backend Development
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=spring,nodejs](https://skillicons.dev/icons?i=spring,nodejs)" height="45" /> \</p>
-
-### 🗄️ Database
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" height="45" />
-\</p>
-
-### 🔧 Tools & Technologies
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,eclipse](https://skillicons.dev/icons?i=git,github,postman,vscode,eclipse)" height="45" />
-\</p>
-
-\<p align="center">
-&#x20; \<i>Always exploring, learning, and building with technology.\</i>
-\</p>
-
 ---
 
 ## 💼 Featured Projects
 
-### 1. 🥛 MilkBasket – Smart Dairy
+### 1.  MilkBasket – Smart Dairy
 
 **Technologies:** Java · Spring Boot · MySQL · JavaScript · Thymeleaf · HTML5 · CSS3 · Bootstrap
 
