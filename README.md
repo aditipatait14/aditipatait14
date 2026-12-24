@@ -59,7 +59,7 @@ Passionate about building clean, maintainable, and scalable systems.
 
 [View Repository](https://github.com/aditipatait14/milkBasket)
 
-
+---
 
 ### 2. 🛒 SnapCart – E-Commerce Application
 
@@ -73,7 +73,7 @@ Passionate about building clean, maintainable, and scalable systems.
 
 [View Repository](https://github.com/aditipatait14/SnapCart)
 
-
+---
 
 ### 3. 📧 Business Automation Platform
 
@@ -102,18 +102,22 @@ Passionate about building clean, maintainable, and scalable systems.
 ### Programming Languages
 ![Java](https://skillicons.dev/icons?i=java)
 ![JavaScript](https://skillicons.dev/icons?i=js)
+---
 
 ### Frontend Development
 ![HTML](https://skillicons.dev/icons?i=html)
 ![CSS](https://skillicons.dev/icons?i=css)
 ![React](https://skillicons.dev/icons?i=react)
 ![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
+---
 
 ### Backend Development
 ![Spring Boot](https://skillicons.dev/icons?i=spring)
+---
 
 ### Database
 ![MySQL](https://skillicons.dev/icons?i=mysql)
+---
 
 ### Tools & IDEs
 ![Git](https://skillicons.dev/icons?i=git)
