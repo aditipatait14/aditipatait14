@@ -21,7 +21,7 @@
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://myportfolio-aditipatait.vercel.app/" target="_blank">
-    <img src="https://shields.io"/>
+    <img src="https://firefox.io"/>
   </a>
 </p>
 
