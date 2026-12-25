@@ -24,7 +24,7 @@
 
 ## 👩‍💻 About Me
 
- <a href="https://myportfolio-aditipatait.vercel.app/" target="_blank"/>
+ <a href="https://myportfolio-aditipatait.vercel.app/" target="_blank">Portfolio</a>
 
 Java Developer with experience in building responsive and scalable web applications using Java, Spring Boot, MySQL, and REST APIs.
 
